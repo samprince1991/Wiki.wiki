@@ -3,4 +3,10 @@
 const tick = Date.now();
 const log = (v) => console.log(`${v} \n Elapsed: ${Date.now() - tick}ms`);
 ```
-
+2. Timeout function which returns promise
+```
+  function timeout(ms) {
+        return new Promise(resolve => setTimeout(resolve, ms));
+      }
+      await timeout(5000);
+```

@@ -10,3 +10,7 @@ const log = (v) => console.log(`${v} \n Elapsed: ${Date.now() - tick}ms`);
       }
       await timeout(5000);
 ```
+3. Object to JSON
+```
+JSON.stringify(obj);
+```
